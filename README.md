@@ -26,7 +26,12 @@ Biar installer .NET 4.8 nggak gagal karena sertifikat kedaluwarsa:
    certutil -addstore -f root "%USERPROFILE%\Desktop\ms2010.cer"
    certutil -addstore -f root "%USERPROFILE%\Desktop\ms2011.cer"
    ```
-5. Jalankan **`NDP48-x86-x64-AllOS-ENU.exe`** sampai selesai.
+Atau jika kalian ingin menjalankan melalui shared folder buatlah folder roots di desktop utama Anda masukan certificate di dalam folder roots lalu jalankan:
+   ```cmd
+      certutil -addstore -f root "Z:\C\Users\User\Desktop\roots\ms2010.cer"
+      certutil -addstore -f root "Z:\C\Users\User\Desktop\roots\ms2011.cer"
+   ```
+6. Jalankan **`NDP48-x86-x64-AllOS-ENU.exe`** sampai selesai.
 
 ---
 
